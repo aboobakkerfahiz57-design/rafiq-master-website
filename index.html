@@ -1,1 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#382923">
 
+<title>Rafeeq Master | Educator & Social Worker</title>
+
+<meta name="description" content="Official personal profile of Rafeeq Master, educator, motivational speaker, mentor and social worker from Mangaluru.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --coffee: #382923;
+  --dark: #211815;
+  --terracotta: #bd795e;
+  --cream: #f5ecdf;
+  --light: #fffaf3;
+  --muted: #88796d;
+  --gold: #d6aa7e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--coffee);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* 3D BACKGROUND */
+
+#particles {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .48;
+}
+
+.background-orb {
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(85px);
+  opacity: .19;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatOrb 12s ease-in-out infinite alternate;
+}
+
+.orb-one {
+  background: #bd795e;
+  top: 10%;
+  left: -150px;
+}
+
+.orb-two {
+  background: #d6aa7e;
+  bottom: 5%;
+  right: -160px;
+  animation-delay: -5s;
+}
+
+.orb-three {
+  background: #795b43;
+  top: 55%;
+  left: 45%;
+  animation-delay: -8s;
+}
+
+@keyframes floatOrb {
+  from {
+    transform: translate3d(0,0,0) scale(1);
+  }
+  to {
+    transform: translate3d(55px,-65px,0) scale(1.2);
+  }
+}
+
+main, header, footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* NAVIGATION */
+
+header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 25px 0;
+  z-index: 100;
+  color: white;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font: 600 23px 'Playfair Display', serif;
+  letter-spacing: 2px;
+}
+
+.logo small {
+  display: block;
+  color: #e2b79b;
+  font: 700 9px 'DM Sans', sans-serif;
+  letter-spacing: 3px;
+  margin-top: 6px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 27px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-contact {
+  border: 1px solid rgba(255,255,255,.5);
+  padding: 10px 17px;
+}
+
+.menu-btn {
+  display: none;
+  color: white;
+  background: transparent;
+  border: 1px solid #ffffff77;
+  padding: 8px 13px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 850px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  background:
+    radial-gradient(circle at 75% 30%, #725044 0%, transparent 35%),
+    linear-gradient(120deg, #211815, #49342c);
+  perspective: 1200px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #211815 5%, #211815ed 38%, #21181577 75%, #21181544),
+    linear-gradient(0deg, #211815 0%, transparent 45%);
+  z-index: 2;
+}
+
+.hero-photo {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 66%;
+  object-fit: cover;
+  object-position: center 23%;
+  opacity: .85;
+  animation: heroImage 1.5s ease both;
+}
+
+@keyframes heroImage {
+  from {
+    transform: scale(1.12);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: .85;
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+  max-width: 760px;
+  padding-top: 100px;
+}
+
+.eyebrow {
+  color: var(--terracotta);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #e7b394;
+}
+
+.hero h1 {
+  font: 600 clamp(55px, 8vw, 100px)/1.08 'Playfair Display', serif;
+  margin: 25px 0;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: #dba17e;
+}
+
+.hero p {
+  color: #e5d5c8;
+  max-width: 560px;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.hero-location {
+  margin-top: 30px;
+  color: #d5b59e;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 25px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--cream);
+  color: var(--coffee);
+}
+
+.btn-outline {
+  border: 1px solid #ffffff77;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px #0004;
+}
+
+/* 3D FLOATING ELEMENT */
+
+.floating-circle {
+  position: absolute;
+  z-index: 3;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid #e3b39166;
+  right: 13%;
+  top: 18%;
+  box-shadow:
+    inset 0 0 35px #e3b39133,
+    0 0 50px #e3b39122;
+  animation: rotate3d 12s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.floating-circle::before,
+.floating-circle::after {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  border: 1px solid #e3b39177;
+  border-radius: 50%;
+  transform: rotateX(65deg);
+}
+
+.floating-circle::after {
+  transform: rotateY(65deg);
+}
+
+@keyframes rotate3d {
+  to {
+    transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+
+/* SECTION */
+
+section:not(.hero) {
+  padding: 110px 0;
+}
+
+.section-title {
+  max-width: 750px;
+  margin-bottom: 55px;
+}
+
+.section-title h2 {
+  font: 600 clamp(38px,5vw,62px)/1.15 'Playfair Display', serif;
+  margin: 15px 0;
+}
+
+.section-title p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.portrait {
+  position: relative;
+  padding: 13px;
+  background: #dfc6ac;
+  box-shadow: 20px 25px 60px #38292322;
+  transform: rotateY(-5deg);
+  transition: .5s;
+}
+
+.portrait:hover {
+  transform: rotateY(0deg) translateY(-8px);
+}
+
+.portrait img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.portrait-label {
+  position: absolute;
+  bottom: 35px;
+  right: -25px;
+  background: var(--terracotta);
+  color: white;
+  padding: 20px 25px;
+  font: 20px 'Playfair Display', serif;
+}
+
+.about-text h2 {
+  font: 600 clamp(40px,5vw,60px)/1.15 'Playfair Display', serif;
+  margin: 20px 0;
+}
+
+.about-text p {
+  color: var(--muted);
+  line-height: 2;
+  margin-bottom: 17px;
+}
+
+/* FACTS */
+
+.facts {
+  background: var(--coffee);
+  color: white;
+}
+
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+.fact {
+  border-left: 1px solid #ffffff44;
+  padding: 10px 25px;
+}
+
+.fact strong {
+  display: block;
+  font: 600 40px 'Playfair Display', serif;
+  color: #e0a887;
+}
+
+.fact span {
+  color: #e0d0c4;
+  font-size: 13px;
+}
+
+/* JOURNEY */
+
+.journey {
+  background: #fffaf3;
+}
+
+.timeline {
+  max-width: 850px;
+  margin-left: 10px;
+  padding-left: 35px;
+  border-left: 1px solid #d7bda6;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -42px;
+  top: 5px;
+  width: 13px;
+  height: 13px;
+  background: var(--terracotta);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px #fffaf3;
+}
+
+.timeline-item h3 {
+  font: 600 25px 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+/* MENTORSHIP CARDS */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+  perspective: 1000px;
+}
+
+.card {
+  background: #fffaf3;
+  border: 1px solid #e7d8c7;
+  padding: 32px;
+  min-height: 230px;
+  transition: .4s;
+  transform-style: preserve-3d;
+}
+
+.card:hover {
+  transform: translateY(-12px) rotateX(4deg) rotateY(-4deg);
+  box-shadow: 0 25px 45px #38292319;
+  border-color: var(--terracotta);
+}
+
+.card-number {
+  color: var(--terracotta);
+  font: 35px 'Playfair Display', serif;
+}
+
+.card h3 {
+  font: 600 23px 'Playfair Display', serif;
+  margin: 17px 0;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* SOCIAL SERVICE */
+
+.service {
+  background: #eadac8;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.service-item {
+  padding: 30px;
+  border-top: 1px solid #c8ac92;
+}
+
+.service-item h3 {
+  font: 600 25px 'Playfair Display', serif;
+  margin-bottom: 12px;
+}
+
+.service-item p {
+  color: #796b5e;
+  line-height: 1.9;
+}
+
+/* AWARDS */
+
+.awards {
+  background: var(--coffee);
+  color: white;
+}
+
+.awards .section-title h2 {
+  color: var(--cream);
+}
+
+.awards .section-title p {
+  color: #d5c2b5;
+}
+
+.award-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.award {
+  padding: 30px 20px;
+  border-top: 1px solid #b18b75;
+  transition: .4s;
+}
+
+.award:hover {
+  transform: translateY(-8px);
+  background: #ffffff09;
+}
+
+.award small {
+  color: #e0a887;
+  letter-spacing: 2px;
+}
+
+.award h3 {
+  font: 600 25px 'Playfair Display', serif;
+  margin: 17px 0;
+}
+
+.award p {
+  color: #d5c2b5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* QUOTE */
+
+.quote {
+  text-align: center;
+  background: #e8d7c4;
+}
+
+.quote h2 {
+  max-width: 850px;
+  margin: 25px auto;
+  font: 500 clamp(32px,5vw,52px)/1.35 'Playfair Display', serif;
+}
+
+/* CONTACT */
+
+.contact-box {
+  padding: 55px;
+  background: linear-gradient(130deg,#a9664d,#c78b6c);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 25px 60px #38292322;
+}
+
+.contact-box h2 {
+  font: 600 clamp(35px,5vw,55px) 'Playfair Display', serif;
+  margin: 15px 0;
+}
+
+.contact-box p {
+  color: #f5dfd0;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  background: #211815;
+  color: white;
+  padding: 45px 0;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-brand {
+  font: 600 25px 'Playfair Display', serif;
+}
+
+footer small {
+  color: #c9b6a9;
+  line-height: 2;
+}
+
+footer a {
+  color: #e3a889;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.back-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 50;
+  width: 45px;
+  height: 45px;
+  border: 0;
+  background: var(--coffee);
+  color: white;
+  cursor: pointer;
+  border-radius: 50%;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s;
+}
+
+.back-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+
+  .menu-btn {
+    display: block;
+    position: relative;
+    z-index: 102;
+  }
+
+  .nav-links {
+    position: fixed;
+    inset: 0;
+    background: #211815f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    z-index: 101;
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-links a {
+    font: 23px 'Playfair Display', serif;
+  }
+
+  .hero {
+    min-height: 800px;
+    align-items: flex-end;
+    padding-bottom: 75px;
+  }
+
+  .hero-photo {
+    width: 100%;
+    height: 75%;
+  }
+
+  .hero::before {
+    background: linear-gradient(
+      0deg,
+      #211815 0%,
+      #211815f5 30%,
+      #21181566 70%,
+      #21181522 100%
+    );
+  }
+
+  .hero h1 {
+    font-size: clamp(48px,12vw,75px);
+  }
+
+  .floating-circle {
+    width: 95px;
+    height: 95px;
+    top: 14%;
+    right: 8%;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .portrait {
+    max-width: 450px;
+    margin: auto;
+  }
+
+  .fact-grid,
+  .card-grid,
+  .award-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fact {
+    border-left: none;
+    border-top: 1px solid #ffffff33;
+    padding: 20px 0;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-box {
+    display: block;
+    padding: 35px 25px;
+  }
+
+  .footer-grid {
+    display: block;
+  }
+
+  .footer-grid > div:last-child {
+    margin-top: 25px;
+  }
+
+  section:not(.hero) {
+    padding: 80px 0;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="background-orb orb-one"></div>
+<div class="background-orb orb-two"></div>
+<div class="background-orb orb-three"></div>
+
+<header>
+  <div class="container nav">
+
+    <a href="#home" class="logo">
+      RAFEEQ MASTER
+      <small>EDUCATOR · MENTOR · HUMANITARIAN</small>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#mentorship">Mentorship</a>
+      <a href="#service">Social Work</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <img
+    class="hero-photo"
+    src="./ChatGPT%20Image%20Dec%2015,%202026,%2004_07_21%20PM.jpg"
+    alt="Rafeeq Master"
+  >
+
+  <div class="floating-circle"></div>
+
+  <div class="container">
+    <div class="hero-content reveal">
+
+      <div class="eyebrow">
+        EDUCATOR · MENTOR · MOTIVATIONAL SPEAKER · SOCIAL WORKER
+      </div>
+
+      <h1>
+        A Life of Purpose.<br>
+        <span>A Legacy of Humanity.</span>
+      </h1>
+
+      <p>
+        Inspiring young minds, supporting communities and making
+        a difference through education, guidance and service.
+      </p>
+
+      <div class="buttons">
+        <a href="#about" class="btn btn-primary">Discover His Journey</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+
+      <div class="hero-location">
+        MANGALURU · DAKSHINA KANNADA · KARNATAKA
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="portrait reveal">
+      <img
+        src="./ChatGPT%20Image%20Dec%2015,%202026,%2004_07_21%20PM.jpg"
+        alt="Portrait of Rafeeq Master"
+      >
+      <div class="portrait-label">Education. Compassion. Service.</div>
+    </div>
+
+    <div class="about-text reveal">
+
+      <div class="eyebrow">ABOUT RAFEEQ MASTER</div>
+
+      <h2>Beyond a Profession. A Commitment to People.</h2>
+
+      <p>
+        Rafeeq Master is an educator, student mentor,
+        motivational speaker and social worker from Mangaluru,
+        Karnataka.
+      </p>
+
+      <p>
+        He began his professional journey as a government school
+        teacher in Karnataka. After years in education, he took
+        voluntary retirement at the age of 40 to dedicate more
+        of his time to grassroots social service, student
+        counselling and public speaking.
+      </p>
+
+      <p>
+        His work focuses on helping students discover opportunities,
+        encouraging people to continue learning and supporting
+        initiatives that strengthen communities.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FACTS -->
+
+<section class="facts">
+  <div class="container fact-grid">
+
+    <div class="fact">
+      <strong>40</strong>
+      <span>Age at voluntary retirement</span>
+    </div>
+
+    <div class="fact">
+      <strong>2 Lakh+</strong>
+      <span>Students mentored — profile information supplied</span>
+    </div>
+
+    <div class="fact">
+      <strong>Mangaluru</strong>
+      <span>Home base and community work</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- JOURNEY -->
+
+<section class="journey" id="journey">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">LIFE & CAREER</div>
+      <h2>A Journey of Learning and Service.</h2>
+      <p>
+        From the classroom to community spaces, his journey
+        reflects a continued commitment to guidance, opportunity
+        and human dignity.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <h3>Teaching Roots</h3>
+        <p>
+          Began his professional career as a government school
+          teacher in Karnataka, contributing to the education
+          and development of students.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <h3>A New Chapter in Social Service</h3>
+        <p>
+          Took voluntary retirement at the age of 40 and turned
+          greater attention to grassroots social work,
+          student counselling and public speaking.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <h3>Talent Research Foundation</h3>
+        <p>
+          Served as an honorary counsellor and advisor,
+          supporting career guidance, scholarship awareness
+          and educational initiatives.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <h3>Association with Snehalaya</h3>
+        <p>
+          Associated with and supported humanitarian work
+          connected with Snehalaya and care for vulnerable people.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <h3>Continuing Community Engagement</h3>
+        <p>
+          Continues to contribute through student programmes,
+          educator development, motivational sessions and
+          community initiatives.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MENTORSHIP -->
+
+<section id="mentorship">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">EDUCATION & MENTORSHIP</div>
+      <h2>Guidance That Reaches Beyond the Classroom.</h2>
+      <p>
+        Encouraging students, supporting educators and helping
+        people make informed choices about learning and life.
+      </p>
+    </div>
+
+    <div class="card-grid">
+
+      <article class="card reveal">
+        <div class="card-number">01</div>
+        <h3>Student Counselling</h3>
+        <p>
+          Guidance and encouragement to help young people
+          understand their strengths and opportunities.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-number">02</div>
+        <h3>Career Guidance</h3>
+        <p>
+          Helping students explore career pathways and make
+          informed decisions about further education.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-number">03</div>
+        <h3>Scholarship Awareness</h3>
+        <p>
+          Supporting awareness of scholarship opportunities
+          and educational assistance for students.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-number">04</div>
+        <h3>Back to School</h3>
+        <p>
+          Encouraging young people who have left school
+          to return to education and continue learning.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-number">05</div>
+        <h3>Faculty Development</h3>
+        <p>
+          Workshops for educators focusing on empathy,
+          inclusive teaching and student needs.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-number">06</div>
+        <h3>Workplace Training</h3>
+        <p>
+          Soft-skills sessions, motivation and team
+          empowerment programmes for professionals.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL SERVICE -->
+
+<section class="service" id="service">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">SOCIAL RESPONSIBILITY</div>
+      <h2>Service Rooted in Humanity.</h2>
+      <p>
+        His community involvement reflects the belief that
+        every person deserves dignity, care and opportunity.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-item reveal">
+        <h3>Community Welfare</h3>
+        <p>
+          Supporting grassroots initiatives and people who
+          need guidance, care and encouragement.
+        </p>
+      </div>
+
+      <div class="service-item reveal">
+        <h3>Humanitarian Support</h3>
+        <p>
+          Association with Snehalaya and humanitarian efforts
+          focused on vulnerable and marginalised people.
+        </p>
+      </div>
+
+      <div class="service-item reveal">
+        <h3>Educational Opportunity</h3>
+        <p>
+          Promoting continued education, scholarship awareness
+          and pathways back into learning.
+        </p>
+      </div>
+
+      <div class="service-item reveal">
+        <h3>Public Awareness</h3>
+        <p>
+          Using talks and community programmes to encourage
+          compassion and social responsibility.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+
+<section class="awards" id="awards">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">AWARDS & RECOGNITION</div>
+      <h2>Honoured for a Life of Contribution.</h2>
+      <p>
+        Recognitions shared for his work in education,
+        mentorship and community service.
+      </p>
+    </div>
+
+    <div class="award-grid">
+
+      <article class="award reveal">
+        <small>2026 · AS SUPPLIED</small>
+        <h3>Dakshina Kannada District Kannada Rajyotsava Award</h3>
+        <p>
+          Recognition shared for contributions to society,
+          education and community welfare.
+        </p>
+      </article>
+
+      <article class="award reveal">
+        <small>2026 · AS SUPPLIED</small>
+        <h3>Beary of the Year Award</h3>
+        <p>
+          Recognition shared for his impact as an educator,
+          mentor and community voice.
+        </p>
+      </article>
+
+      <article class="award reveal">
+        <small>2026 · AS SUPPLIED</small>
+        <h3>Guru Chaithanya Award</h3>
+        <p>
+          Recognition shared for dedication to teaching,
+          guidance and student mentorship.
+        </p>
+      </article>
+
+    </div>
+
+    <p style="margin-top:30px;color:#d5c2b5;font-size:12px;">
+      Other felicitation details and award dates should be
+      verified against original certificates before publication.
+    </p>
+
+  </div>
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+  <div class="container reveal">
+
+    <div class="eyebrow">A GUIDING THOUGHT</div>
+
+    <h2>
+      "The value of education is seen not only in what we learn,
+      but in how we serve others."
+    </h2>
+
+    <p style="color:#88796d;font-size:12px;">
+      An editorial thought created for this website,
+      not a direct quotation attributed to Rafeeq Master.
+    </p>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container">
+
+    <div class="contact-box reveal">
+
+      <div>
+        <div class="eyebrow" style="color:#ffe1cf;">
+          CONNECT & COLLABORATE
+        </div>
+
+        <h2>Let's Make a Positive Difference.</h2>
+
+        <p>
+          For speaking engagements, student programmes,
+          educational workshops and community initiatives,
+          connect with the website team.
+        </p>
+      </div>
+
+      <a
+        class="btn btn-primary"
+        href="https://wa.me/918088590273"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contact Website Team →
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-grid">
+
+    <div>
+      <div class="footer-brand">RAFEEQ MASTER</div>
+      <small>
+        Educator · Mentor · Motivational Speaker · Social Worker
+      </small>
+      <br>
+      <small>Mangaluru, Karnataka, India</small>
+    </div>
+
+    <div>
+      <small>Website designed & developed by</small>
+      <br>
+
+      <a
+        href="https://wa.me/918088590273"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <strong>VELORA DIGITAL</strong>
+      </a>
+
+      <br>
+
+      <small>
+        © <span id="year"></span> Rafeeq Master. All rights reserved.
+      </small>
+    </div>
+
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+  const open = navLinks.classList.toggle("open");
+
+  menuBtn.textContent = open ? "✕" : "☰";
+  menuBtn.setAttribute("aria-expanded", String(open));
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+    menuBtn.setAttribute("aria-expanded", "false");
+
+  });
+
+});
+
+/* SCROLL REVEAL */
+
+const observer = new IntersectionObserver((entries) => {
+
+  entries.forEach(entry => {
+
+    if(entry.isIntersecting) {
+
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+
+    }
+
+  });
+
+}, {threshold: 0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+  observer.observe(element);
+
+});
+
+/* BACK TO TOP */
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+
+  backTop.classList.toggle("show", window.scrollY > 450);
+
+}, {passive:true});
+
+backTop.addEventListener("click", () => {
+
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+
+});
+
+/* PARTICLE 3D-STYLE BACKGROUND */
+
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+let width, height;
+let particles = [];
+let animationFrame;
+
+const reducedMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+function resizeCanvas() {
+
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+  width = window.innerWidth;
+  height = window.innerHeight;
+
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  createParticles();
+
+}
+
+function createParticles() {
+
+  const count = Math.min(
+    75,
+    Math.floor((width * height) / 17000)
+  );
+
+  particles = [];
+
+  for(let i = 0; i < count; i++) {
+
+    particles.push({
+
+      x: Math.random() * width,
+      y: Math.random() * height,
+
+      z: Math.random(),
+
+      radius: Math.random() * 2 + .5,
+
+      speed: Math.random() * .35 + .08,
+
+      opacity: Math.random() * .45 + .12
+
+    });
+
+  }
+
+}
+
+function drawParticles() {
+
+  ctx.clearRect(0,0,width,height);
+
+  particles.forEach((p,i) => {
+
+    const depth = .4 + p.z;
+
+    if(!reducedMotion) {
+      p.y -= p.speed * depth;
+      p.x += Math.sin(p.y * .005) * .15;
+    }
+
+    if(p.y < -10) {
+      p.y = height + 10;
+      p.x = Math.random() * width;
+    }
+
+    const size = p.radius * depth;
+
+    ctx.beginPath();
+
+    ctx.arc(
+      p.x,
+      p.y,
+      size,
+      0,
+      Math.PI * 2
+    );
+
+    ctx.fillStyle =
+      `rgba(190,135,105,${p.opacity})`;
+
+    ctx.fill();
+
+    for(let j = i + 1; j < particles.length; j++) {
+
+      const other = particles[j];
+
+      const dx = p.x - other.x;
+      const dy = p.y - other.y;
+
+      const distance = Math.sqrt(dx*dx + dy*dy);
+
+      if(distance < 105) {
+
+        ctx.beginPath();
+
+        ctx.moveTo(p.x,p.y);
+        ctx.lineTo(other.x,other.y);
+
+        ctx.strokeStyle =
+          `rgba(190,135,105,${.075 * (1-distance/105)})`;
+
+        ctx.lineWidth = .6;
+        ctx.stroke();
+
+      }
+
+    }
+
+  });
+
+  if(!reducedMotion) {
+    animationFrame = requestAnimationFrame(drawParticles);
+  }
+
+}
+
+window.addEventListener("resize", resizeCanvas);
+
+resizeCanvas();
+drawParticles();
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
